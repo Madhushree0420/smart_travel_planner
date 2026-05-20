@@ -1,38 +1,41 @@
-Smart Travel Planner Readme
-Smart Travel Planner Pro
+**Smart Travel Planner** 
+
 
 A Flutter-based travel planning and budget management application that helps users organize trips, track expenses, estimate travel costs, and discover nearby tourist attractions.
 
-Features
-Budget Management
-Set a travel budget
-Add and categorize expenses
-Track total expenses
-Calculate remaining balance
-Visual budget progress tracking
-Delete expenses dynamically
-Travel Planning
-Enter source and destination locations
-Route calculation simulation
-Distance estimation
-Nearby tourist place recommendations
-Destination-based attraction suggestions
-Smart Calculations
-Cost per kilometer analysis
-Budget usage percentage
-Expense tracking summary
-User Interface
-Modern Flutter UI
-Gradient background design
-Responsive layout
-Interactive cards and forms
-SnackBar notifications
-Technologies Used
+**Features**
+-Budget Management
+-Set a travel budget
+-Add and categorize expenses
+-Track total expenses
+-Calculate remaining balance
+-Visual budget progress tracking
+-Delete expenses dynamically
+-Travel Planning
+-Enter source and destination locations
+-Route calculation simulation
+-Distance estimation
+-Nearby tourist place recommendations
+-Destination-based attraction suggestions
+-Smart Calculations
+-Cost per kilometer analysis
+-Budget usage percentage
+-Expense tracking summary
+
+
+**User Interface**
+-Modern Flutter UI
+-Gradient background design
+-Responsive layout
+-Interactive cards and forms
+-SnackBar notifications
+
+**Technologies Used**
 Flutter
 Dart
 Material UI
 
-
+"" bash
 Project Structure
 smart_travel_planner/
 │
@@ -49,7 +52,7 @@ smart_travel_planner/
 └── README.md
 Installation
 Prerequisites
-
+""
 Make sure the following are installed:
 
 Flutter SDK
