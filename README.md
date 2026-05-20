@@ -4,39 +4,64 @@
 A Flutter-based travel planning and budget management application that helps users organize trips, track expenses, estimate travel costs, and discover nearby tourist attractions.
 
 **Features**
+
 -Budget Management
+
 -Set a travel budget
+
 -Add and categorize expenses
+
 -Track total expenses
+
 -Calculate remaining balance
+
 -Visual budget progress tracking
+
 -Delete expenses dynamically
+
 -Travel Planning
+
 -Enter source and destination locations
+
 -Route calculation simulation
+
 -Distance estimation
+
 -Nearby tourist place recommendations
+
 -Destination-based attraction suggestions
+
 -Smart Calculations
+
 -Cost per kilometer analysis
+
 -Budget usage percentage
+
 -Expense tracking summary
 
-
 **User Interface**
+
 -Modern Flutter UI
+
 -Gradient background design
+
 -Responsive layout
+
 -Interactive cards and forms
+
 -SnackBar notifications
 
 **Technologies Used**
+
 Flutter
+
 Dart
+
 Material UI
 
 
-Project Structure
+**Project Structure**
+
 smart_travel_planner/
 │
 ├── android/
@@ -62,14 +87,20 @@ smart_travel_planner/
 └── README.md
 
 
-**Installation
-Prerequisites**
+**Installation**
+
+**Prerequisites**
+
 Make sure the following are installed:
 
 -Flutter SDK
+
 -Dart SDK
+
 -Android Studio or VS Code
+
 -Emulator or physical device
+
 **Setup Instructions**
 1. Clone the Repository
 git clone <your-repository-link>
@@ -95,29 +126,46 @@ Delhi
 Additional destinations can easily be added inside the placeData map in main.dart.
 
 **Future Enhancements**
+
 Google Maps API integration
+
 Real-time route optimization
+
 Hotel and restaurant recommendations
+
 AI-powered travel suggestions
+
 Firebase authentication
+
 Cloud expense storage
+
 Weather integration
+
 Voice assistant support
+
 Multi-day itinerary planner
+
 Screenshots
 
 This project demonstrates:
 
 Flutter state management using setState
+
 UI development with Material Design
+
 Form handling in Flutter
+
 List management and dynamic updates
+
 Basic travel and budget calculation logic
+
 Responsive mobile app development
 
 
 **Author**
+
 Developed by Madhushree S.
 
 License
+
 This project is developed for educational and learning purposes.
